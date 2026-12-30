@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FluxFPS · Free Fire en PC — Descarga</title>
+<link rel="icon" href="logo.png">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#0B0C10;color:#F4F5F7;font-family:"Segoe UI",system-ui,sans-serif;line-height:1.55}
+  main{max-width:900px;margin:0 auto;padding:48px 20px}
+  header{text-align:center}
+  header img{width:96px;height:96px}
+  h1{font-style:italic;font-size:clamp(28px,6vw,44px);margin-top:14px}
+  h1 span{display:block;color:#6E4BFF;font-size:.55em;letter-spacing:.2em;font-style:normal}
+  .lead{color:#C8CBD2;margin:14px auto 26px;max-width:520px}
+  .download{display:inline-block;background:#6E4BFF;color:#fff;font-weight:700;font-size:18px;padding:14px 34px;border-radius:12px;text-decoration:none}
+  .download:hover{filter:brightness(1.12)}
+  small{display:block;color:#80848F;margin-top:10px}
+  h2{margin:48px 0 16px;font-size:22px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+  .card{background:#141519;border:1px solid #2A2C35;border-radius:12px;padding:16px}
+  .card p{color:#80848F;font-size:14px;margin-top:4px}
+  ol{padding-left:22px;color:#C8CBD2}
+  .social{display:flex;flex-wrap:wrap;gap:12px}
+  .social a,.social button{display:flex;align-items:center;gap:12px;background:#141519;border:1px solid #2A2C35;border-radius:12px;padding:14px 20px;color:#F4F5F7;font:inherit;text-align:left;text-decoration:none;cursor:pointer}
+  .social a:hover,.social button:hover{border-color:#6E4BFF}
+  .social svg{width:26px;height:26px}
+  .social b{display:block}
+  .social i{font-style:normal;color:#80848F;font-size:13px}
+  footer{margin-top:48px;border-top:1px solid #2A2C35;padding-top:18px;color:#80848F;font-size:14px}
+  footer a{color:#C8CBD2}
+  html{scroll-behavior:smooth}
+  nav{position:sticky;top:0;background:#0B0C10ee;border-bottom:1px solid #2A2C35;display:flex;flex-wrap:wrap;justify-content:center;gap:22px;padding:12px}
+  nav a{color:#C8CBD2;text-decoration:none;font-size:14px}
+  nav a:hover{color:#6E4BFF}
+  section{scroll-margin-top:60px}
+  .fps{margin:26px auto 0;max-width:520px;border:1px solid #6E4BFF;background:#17142A;border-radius:14px;padding:18px}
+  .fps strong{display:block;font-size:clamp(26px,6vw,36px);color:#22E6A0}
+  .fps p{color:#C8CBD2;font-size:13px;margin-top:4px}
+  figure{margin-bottom:22px}
+  figure img{width:100%;height:auto;border:1px solid #2A2C35;border-radius:12px;display:block}
+  figcaption{color:#80848F;font-size:14px;margin-top:8px}
+  details{background:#141519;border:1px solid #2A2C35;border-radius:12px;padding:14px 16px;margin-bottom:10px}
+  summary{cursor:pointer;font-weight:600}
+  details p{color:#C8CBD2;margin-top:8px}
+  code{display:block;word-break:break-all;color:#80848F;font-size:12px;margin-top:6px}
+  img,video,iframe,embed,object{max-width:100%}
+  .menu{display:contents}
+  .menu-btn{display:none}
+
+  /* Móvil: pantallas estrechas y teléfonos en horizontal. El escritorio no cambia. */
+  @media (max-width:767px),(max-width:960px) and (pointer:coarse){
+    html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+    body{overflow-wrap:break-word}
+    main{padding:32px 20px}
+    h1 span{font-size:max(16px,.55em)}
+    nav a,small,.card p,.fps p,.social i,figcaption,footer,code{font-size:16px}
+    header{scroll-margin-top:80px}
+    .grid{grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr))}
+
+    nav{gap:0 8px;padding:6px 12px}
+    nav a{display:flex;align-items:center;min-width:44px;min-height:44px;padding:0 8px}
+    .js .menu-btn{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:44px;padding:0 8px;background:none;border:0;border-radius:8px;color:#F4F5F7;font:inherit;font-weight:600;cursor:pointer}
+    .menu-btn svg{width:24px;height:24px}
+    .menu-btn[aria-expanded="true"] .open,.menu-btn[aria-expanded="false"] .close{display:none}
+    .js .menu{display:none;position:absolute;top:100%;left:0;right:0;padding:6px 12px 12px;background:#0B0C10;border-bottom:1px solid #2A2C35;max-height:calc(100vh - 57px);max-height:calc(100dvh - 57px);overflow-y:auto;overscroll-behavior:contain}
+    .js .menu.is-open{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+
+    details{padding:0}
+    summary{padding:14px 16px}
+    details p{margin:0;padding:0 16px 14px}
+    .social a,.social button{flex:1 1 240px}
+    .social svg{flex:none}
+    footer a{display:inline-flex;align-items:center;min-height:44px}
+  }
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<nav aria-label="Principal">
+  <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu">Menú
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="open" d="M4 6h16M4 12h16M4 18h16"/><path class="close" d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <div class="menu" id="menu"><a href="#inicio">Inicio</a><a href="#capturas">Capturas</a><a href="#funciones">Funciones</a><a href="#instalar">Instalar</a><a href="#preguntas">Preguntas</a><a href="#novedades">Novedades</a><a href="#redes">Redes</a></div>
+</nav>
+<main>
+  <header id="inicio">
+    <img src="logo.png" alt="Logo de FluxFPS">
+    <h1>FluxFPS <span>FREE FIRE EN PC</span></h1>
+    <p class="lead">Prepara BlueStacks o MSI App Player antes de cada partida de Free Fire, con un botón y en español.</p>
+    <div class="fps">
+      <strong>Modo emulador</strong>
+      Prioridad alta, modo juego y RAM limpia con un botón.
+      <p>No modifica Free Fire. El resultado depende de tu PC.</p>
+    </div>
+    <p style="margin:26px 0 0"></p>
+    <a class="download" href="FluxFPS.zip" download>Descargar beta gratis</a><small>Gratis por 1 mes desde que entras por primera vez</small>
+    <small>Versión 1.1 beta · Probada en Windows 10</small>
+  </header>
+
+  <section id="capturas">
+  <h2>Así se ve</h2>
+  <figure><img src="img/inicio.png" alt="Pantalla de inicio" width="1040" height="720"><figcaption>Inicio: optimiza tu emulador y mira cómo configurar BlueStacks en tu PC.</figcaption></figure>
+  <figure><img src="img/fps.png" alt="Sección FPS Boost" width="1040" height="720" loading="lazy"><figcaption>FPS Boost: marcas los ajustes y después pulsas Aplicar cambios.</figcaption></figure>
+  <figure><img src="img/optimizado.png" alt="Emulador optimizado" width="1040" height="720" loading="lazy"><figcaption>Te muestra qué cambió, y Restaurar lo deshace.</figcaption></figure>
+  </section>
+
+  <section id="funciones">
+  <h2>Qué incluye</h2>
+  <div class="grid">
+    <div class="card"><b>Modo emulador</b><p>Detecta BlueStacks y MSI App Player, los prepara y deshace los cambios cuando quieras.</p></div>
+    <div class="card"><b>FPS sin límite</b><p>Sube a 9999 el límite de FPS de MSI App Player o BlueStacks, y lo devuelve cuando quieras.</p></div>
+    <div class="card"><b>Guía de BlueStacks</b><p>Te dice cuántos núcleos y memoria asignar según tu PC.</p></div>
+    <div class="card"><b>FPS Boost</b><p>Ajustes de Windows que eliges tú y aplicas con un botón. Se pueden restaurar.</p></div>
+    <div class="card"><b>Modo juego y RAM</b><p>Cierra lo que sobra y libera memoria antes de jugar.</p></div>
+    <div class="card"><b>DNS y red</b><p>Compara servidores DNS y mide tu conexión.</p></div>
+    <div class="card"><b>Limpieza y espacio</b><p>Temporales, programas de inicio y lo que más ocupa en tu disco.</p></div>
+  </div>
+
+  <h2>Qué cambia en tu PC</h2>
+  <p>Según lo que elijas: ajustes del registro, servicios, plan de energía, DNS, programas de inicio y prioridad de procesos. También puede cerrar programas, desinstalar y borrar archivos. La limpieza de temporales borra de forma permanente.</p>
+  </section>
+
+  <section id="instalar">
+  <h2>Cómo instalar</h2>
+  <ol>
+    <li>Descarga el archivo ZIP y extráelo en una carpeta.</li>
+    <li>Abre <b>FluxFPS.exe</b>. La beta no está firmada, así que Windows puede mostrar un aviso.</li>
+    <li>Crea tu cuenta. Se guarda solo en tu PC.</li>
+  </ol>
+  <small>Es una beta: guarda una copia de tus archivos importantes antes de usarla. Los resultados dependen de cada equipo.</small>
+
+  <code>SHA-256 del ZIP: 31C7A73F94076D212640FE82A663CE78267FBB46F20D81F5C278CBBCBE3C3A71</code>
+  </section>
+
+  <section id="preguntas">
+  <h2>Preguntas frecuentes</h2>
+  <details><summary>¿Cuánto voy a ganar en FPS?</summary><p>No prometemos una cifra. Cada PC es distinto: mide tu juego antes y después.</p></details>
+  <details><summary>¿Cómo deshago los cambios?</summary><p>En Inicio pulsa Restaurar en el modo emulador y, con el emulador cerrado, Volver a mis FPS. En FPS Boost pulsa Predeterminado y luego Aplicar cambios. El DNS tiene su botón Restaurar. Antes de aplicar ajustes de FPS Boost o DNS la app también intenta crear un punto de restauración de Windows.</p></details>
+  <details><summary>Windows dice que protegió mi PC</summary><p>La beta todavía no está firmada. Descárgala solo desde esta página. Si decides abrirla, pulsa Más información y luego Ejecutar de todas formas.</p></details>
+  <details><summary>¿Necesito permisos de administrador?</summary><p>Solo para algunos ajustes, como el DNS o los servicios. La app te ofrece abrirse como administrador.</p></details>
+  <details><summary>¿Se envían mis datos?</summary><p>La app no envía tus datos a FluxFPS. La cuenta se guarda en tu PC. Necesita internet: al abrirse consulta GitHub, se actualiza sola y puede quedar en mantención. Al probar DNS y red se conecta con Cloudflare, Google, Quad9, OpenDNS y AdGuard.</p></details>
+  <details><summary>Algo falló, ¿cómo aviso?</summary><p>En la app entra en Seguridad, pulsa Ver registro de errores, revisa el archivo y envíamelo por Discord (fabizinvffx).</p></details>
+  </section>
+
+  <section id="novedades">
+  <h2>Novedades</h2>
+  <div class="card"><b>Versión 1.1 beta · diciembre 2026</b><p>Primera versión para Free Fire en PC: modo emulador, guía de BlueStacks, FPS Boost, modo juego, RAM, DNS, limpieza, análisis de disco, apps, red y revisión de arranque.</p></div>
+  </section>
+
+  <section id="redes">
+  <h2>Sígueme</h2>
+  <div class="social">
+    <a href="https://www.tiktok.com/@fabizinvffx" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+      <span><b>TikTok</b><i>@fabizinvffx</i></span>
+    </a>
+    <button type="button" id="discord">
+      <svg viewBox="0 0 24 24" fill="#5865F2" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg>
+      <span><b>Discord</b><i id="hint">fabizinvffx · pulsa para copiar</i></span>
+    </button>
+  </div>
+
+  </section>
+
+  <footer><a href="TERMINOS.txt">Términos de uso y privacidad</a> · © 2026 FluxFPS<br>Herramienta independiente, sin relación con Garena, BlueStacks ni MSI.</footer>
+</main>
+<script>
+  (function () {
+    var nav = document.querySelector('nav');
+    var btn = nav.querySelector('.menu-btn');
+    var menu = document.getElementById('menu');
+    function setOpen(open) {
+      menu.classList.toggle('is-open', open);
+      btn.setAttribute('aria-expanded', String(open));
+    }
+    function isOpen() { return menu.classList.contains('is-open'); }
+    btn.addEventListener('click', function () { setOpen(!isOpen()); });
+    menu.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
+    document.addEventListener('click', function (e) { if (!nav.contains(e.target)) setOpen(false); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && isOpen()) { setOpen(false); btn.focus(); }
+    });
+  })();
+
+  document.getElementById('discord').addEventListener('click', function () {
+    var hint = document.getElementById('hint');
+    navigator.clipboard.writeText('fabizinvffx').then(
+      function () { hint.textContent = 'Usuario copiado: fabizinvffx'; },
+      function () { hint.textContent = 'Búscame como fabizinvffx'; });
+  });
+</script>
+</body>
+</html>

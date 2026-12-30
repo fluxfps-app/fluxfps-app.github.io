@@ -1,0 +1,95 @@
+﻿FluxFPS 1.1 (beta)
+TÉRMINOS DE USO Y PRIVACIDAD
+Última actualización: 27 de diciembre de 2026
+
+Al usar la aplicación aceptas lo siguiente. Si no estás de acuerdo, no la uses.
+
+
+TÉRMINOS DE USO
+
+1. Qué es
+Una aplicación para Windows que limpia archivos temporales y cambia ajustes del
+sistema pensados para jugar. Es una versión beta: puede tener errores.
+
+2. Rendimiento
+Esta versión para emuladores no promete una cantidad de FPS. El resultado
+depende de cada equipo y juego, puede no haber mejora y algún ajuste puede
+empeorarlo.
+
+3. Qué cambia en tu PC
+Según lo que elijas, la aplicación puede cambiar el registro, servicios, plan de
+energía, DNS, adaptador de red, programas de inicio y prioridad de procesos.
+También puede cerrar programas, desinstalar aplicaciones y borrar archivos.
+El modo emulador cambia el ratón, la grabación de fondo, el modo juego, el plan
+de energía y la prioridad del emulador. El botón FPS sin límite cambia el valor
+max_fps en el archivo de configuración del emulador (bluestacks.conf) y guarda
+una copia para volver atrás. No modifica Free Fire.
+
+4. Antes de usarla
+- Guarda tu trabajo y haz una copia de tus archivos importantes.
+- Cerrar programas puede hacer perder lo que no esté guardado.
+- La limpieza de temporales borra de forma permanente.
+- Lo que borras desde el analizador de disco va a la Papelera, salvo que Windows
+  avise que no cabe.
+- Antes de aplicar ajustes de FPS Boost o DNS se intenta crear un punto de
+  restauración. No recupera tus archivos personales.
+- Úsala solo en un equipo que sea tuyo o con permiso de su dueño.
+
+5. Responsabilidad
+La aplicación se entrega tal como está. Tú decides qué aplicar, desinstalar o
+borrar. Hasta donde lo permita la ley de tu país, el creador de FluxFPS no responde por
+pérdida de datos, fallos del equipo ni problemas derivados de su uso. Esto no
+limita los derechos que la ley te reconoce como consumidor.
+
+6. Licencia
+La beta es gratis durante 30 días por PC, contados desde la primera vez que entras, y es para uso personal. Al terminar la aplicación se bloquea por completo y solo permite revertir los cambios que hizo. No se cobra nada de forma automática. No la vendas, no la modifiques ni la
+publiques como propia.
+
+No está afiliada a Garena, BlueStacks, MSI, Microsoft ni a otros fabricantes de
+juegos o de hardware. Sus nombres pertenecen a sus dueños.
+
+
+PRIVACIDAD
+
+La aplicación no envía tus datos a FluxFPS. No tiene publicidad ni
+estadísticas de uso.
+
+Qué se guarda, solo en tu PC (carpeta %LOCALAPPDATA%\Optimizador):
+- Cuenta: nombre de usuario y una huella de la contraseña, no la contraseña.
+- Sesión recordada, cifrada por Windows, si marcas la casilla.
+- Preferencias, juegos y emuladores con su ubicación y la última optimización.
+- Copias de los ajustes anteriores, para poder restaurarlos.
+- Fecha de inicio de la beta y última hora vista (también en el registro de Windows, HKCU\Software\FluxFPS).
+- Registro de errores. Se intenta borrar tu nombre de usuario; revisa el archivo
+  antes de compartirlo.
+
+Conexiones a internet:
+- Cada vez que se abre, consulta archivos de FluxFPS alojados en GitHub para
+  saber si hay una versión nueva; si la hay, la descarga e instala sola. No se
+  envían datos tuyos. Solo se instala lo firmado por FluxFPS.
+- Al abrirse y cada minuto mientras está abierta, consulta ahí mismo si la app
+  está disponible. La app necesita internet para funcionar, y FluxFPS puede
+  ponerla en mantención o exigir una versión nueva. Revertir tus cambios sigue
+  disponible en la pantalla de bloqueo, también sin internet.
+- Al probar DNS, consulta direcciones conocidas en Cloudflare, Google, Quad9,
+  OpenDNS y AdGuard.
+- Al probar la red, hace ping a servidores de Cloudflare, Google y Quad9.
+- Si cambias el DNS, el proveedor que elijas recibirá las consultas de tu PC,
+  con sus propias normas de privacidad.
+Como en cualquier conexión, esos servicios ven tu dirección IP.
+
+
+CÓMO DEJAR DE USARLA
+
+1. En Inicio pulsa Restaurar en el modo emulador y, con el emulador cerrado,
+   Volver a mis FPS. En FPS Boost pulsa Predeterminado y luego Aplicar cambios.
+2. En DNS restaura el anterior, apaga el Modo juego y reactiva los programas de
+   inicio que hayas desactivado.
+3. Cierra la app y borra el .exe y la carpeta %LOCALAPPDATA%\Optimizador.
+Hazlo en ese orden: la carpeta contiene las copias para restaurar.
+
+
+CONTACTO
+Dudas o errores:
+- TikTok: @fabizinvffx
+- Discord: fabizinvffx
